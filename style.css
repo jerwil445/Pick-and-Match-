@@ -121,8 +121,7 @@ p {
   background-color: #ffffff6b;
 }
 
-<<<<<<< HEAD
-=======
+
 .pass-input-field {
   width: 100%;
   position: relative;
@@ -143,7 +142,6 @@ p {
   background: none;
 }
 
->>>>>>> newrepo/Original-Pick-and-Match
 .input-field input,
 .input-field select {
   width: 100%;
@@ -155,8 +153,7 @@ p {
   background: none;
 }
 
-<<<<<<< HEAD
-=======
+
 /* Password Strength bar */
 .password-strenght-container {
   width: 100%;
@@ -182,7 +179,7 @@ p {
   display: none;
 }
 
->>>>>>> newrepo/Original-Pick-and-Match
+
 .input-field label {
   position: absolute;
   left: 5px;
@@ -195,12 +192,12 @@ p {
   padding: 0 10px;
 }
 
-<<<<<<< HEAD
+
 /* Float when focused */
 /* Float when focused */
 .input-field input:focus ~ label,
 .input-field input:not(:placeholder-shown) ~ label,
-=======
+
 /* Password Field input */
 .pass-input-field label {
   position: absolute;
@@ -222,7 +219,7 @@ p {
 .input-field input:not(:placeholder-shown) ~ label,
 /* Password Field input */
 .pass-input-field input:not(:placeholder-shown) ~ label,
->>>>>>> newrepo/Original-Pick-and-Match
+
 .input-field select:focus ~ label,
 .input-field select:valid ~ label {
   top: -8px;
